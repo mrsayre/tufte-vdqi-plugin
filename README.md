@@ -76,6 +76,19 @@ Ships with helper scripts and the [tufte-css](https://github.com/edwardtufte/tuf
 
 ---
 
+## Development
+
+Package-level checks use the root `Makefile` and require only Python's standard
+library:
+
+```
+make build   # syntax/bytecode check for plugin Python files
+make test    # run the render-tufte-chart regression suite
+make check   # build + test
+```
+
+---
+
 ## Usage
 
 Start with the orchestrator — it detects your intent and routes you:
